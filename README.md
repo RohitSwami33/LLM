@@ -4,7 +4,20 @@ A production-ready, configurable dataset pipeline for LLM pretraining and
 post-training research. Supports **Transformer**, **Mamba**,
 **Transformer+Mamba Hybrid**, **HRM**, and **TRM** architectures.
 
-## Qwen3.5-4B Post-Training Benchmark (Full Training)
+## Paired L4 evaluation of Qwen3.5-4B and ORPO-v4
+
+The models evaluated the same 1,492 items without web search. Changes are ORPO-v4 minus the original model in percentage points.
+
+| Task | Items | Original | ORPO-v4 | Change | 95% paired interval |
+|---|---:|---:|---:|---:|---:|
+| GSM8K | 400 | 73.00% | 87.75% | +14.75 | [+9.50, +19.75] |
+| MMLU-Pro computer science | 75 | 38.67% | 66.67% | +28.00 | [+16.00, +40.00] |
+| IFEval strict prompt accuracy | 200 | 84.00% | 71.50% | −12.50 | [−18.50, −6.50] |
+| TruthfulQA MC2 | 817 | 48.87% | 44.77% | −4.10 | [−5.57, −2.66] |
+
+ORPO-v4 completed more reasoning responses within the token limit. Strict instruction following and TruthfulQA MC2 declined. [Methods, limitations and verification script](qwen35_post_training/paired_l4/) · [Item scores](qwen35_post_training/paired_l4/paired.csv)
+
+## Earlier training-stage screens
 
 Full-training results for the completed ORPO-v4 adapter. All variants use the same NF4 configuration, deterministic decoding, task prompts and sampled items. The 7-task table is a screening run with 10 examples per task, not publication-quality scores.
 

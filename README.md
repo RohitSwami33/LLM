@@ -1,5 +1,9 @@
 # LLM Dataset Pipeline
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25468248.svg)](https://doi.org/10.5281/zenodo.25468248)
+
+**Preprint:** *Post-Training Qwen3.5-4B for Local Android Inference with Optional Web Search* (Rohit Swami, Namish Sharma, Akhilesh Pottekat, Dec 2026) — [doi:10.5281/zenodo.25468248](https://doi.org/10.5281/zenodo.25468248)
+
 A production-ready, configurable dataset pipeline for LLM pretraining and
 post-training research. Supports **Transformer**, **Mamba**,
 **Transformer+Mamba Hybrid**, **HRM**, and **TRM** architectures.
